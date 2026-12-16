@@ -5,7 +5,6 @@ Indie builder shipping small, useful web products — games, tools, and AI exper
 ## Live projects
 
 - **Wannianli (万年历)** — A fully functional Chinese perpetual calendar web app with lunar calendar conversion (1900–2100), solar terms, festivals, and local agenda management. Mobile-first PWA.
-  https://wannianli-rili.netlify.app/
 - **Chao Nengli Diguo (钞能力帝国)** — A browser tycoon game with unlimited virtual currency: shopping, investments, auctions, city building, random events, and achievements. Single-file, no dependencies.
   https://chao-nengli-diguo.netlify.app/
 - **Gate Legion (草原军团)** — Portrait gate-runner mobile web game, deployed from the OpenGame template ecosystem.
